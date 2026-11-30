@@ -180,6 +180,7 @@
 - [https://www.shadcndeck.com/blog/how-to-build-landing-page-nextjs-shadcn?ref=dailydev](https://www.shadcndeck.com/blog/how-to-build-landing-page-nextjs-shadcn?ref=dailydev)<br>
 - [https://www.freecodecamp.org/news/how-to-build-a-flashcard-study-app-with-next-js-and-mongodb/](https://www.freecodecamp.org/news/how-to-build-a-flashcard-study-app-with-next-js-and-mongodb/)<br>
 - [https://www.freecodecamp.org/news/build-an-e-commerce-web-app-with-paystack-nextjs-supabase/](https://www.freecodecamp.org/news/build-an-e-commerce-web-app-with-paystack-nextjs-supabase/)<br>
+- [https://www.freecodecamp.org/news/how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs/](https://www.freecodecamp.org/news/how-to-build-passkey-authentication-with-webauthn-next-js-and-nestjs/)<br>
 
 ## Next auth
 - [https://remaster.com/blog/next-auth-jwt-session](https://remaster.com/blog/next-auth-jwt-session)<br>
